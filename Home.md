@@ -2,8 +2,8 @@
 ## Welcome to the Roliudi wiki!
 
 
-> * [Feature Home](https://github.com/flsapucaia/roliudi/wiki)
+> * [Roliudi Features](https://github.com/flsapucaia/roliudi/wiki/Roliudi-Features)
 > * [Feature Navigation - Guide](https://github.com/flsapucaia/roliudi/wiki/Navigation-Guide)
 > * Feature Movies
-> * Feature Busca
-> * Tela do filme ao clicar no filme
+> * Feature Search
+> * Movie Screen
