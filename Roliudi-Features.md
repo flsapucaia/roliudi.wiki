@@ -1,7 +1,4 @@
 
-## Welcome to the Roliudi wiki!
-
-
 ***
 ### Features:
 
