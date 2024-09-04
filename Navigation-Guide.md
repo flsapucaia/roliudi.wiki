@@ -126,7 +126,6 @@ val action = FragmentADirections.actionFragmentAToFragmentB(argumento)
 findNavController().navigate(action)
 E no FragmentB, você pode recuperar esse argumento:
 
-
 val args: FragmentBArgs by navArgs()
 val argumentoRecebido = args.argumento
 
